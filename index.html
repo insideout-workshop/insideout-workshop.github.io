@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>InsideOut 2027 · Knowledge-Guided Measurement of AI Systems · ESWC 2027</title>
 <meta name="description" content="InsideOut: Knowledge-Guided Measurement of AI Systems, from Mechanisms to Harnesses. 1st International Workshop at ESWC 2027, Limassol, Cyprus.">
@@ -31,6 +32,7 @@
       <li><a href="#committee">Program Committee</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+    <button class="theme-btn" id="theme" type="button" aria-label="Switch colour theme"><span class="dot" aria-hidden="true"></span><span id="theme-label">Light mode</span></button>
     <p class="side-foot">1st edition<br><svg class="flag" viewBox="0 0 30 20" role="img" aria-label="Flag of Cyprus"><rect width="30" height="20" fill="#fff"/><path d="M6.5 8.4 9 7.2 11 7.6 13.4 6 15.6 6.6 17.6 5.6 20 6.6 22.2 6.4 23.6 7.8 21.6 9 19.4 9.4 17.4 10.6 14.6 10.2 12.4 11 10.2 10.2 8 10.6Z" fill="#D57800"/><g fill="none" stroke="#4E7A2F" stroke-width=".85" stroke-linecap="round"><path d="M8.6 13.6Q15 18.6 21.4 13.6"/><path d="M11 15.4 10.6 13.8M13.2 16.4 13 14.6M15.4 16.8 15.4 15M17.6 16.4 17.8 14.6M19.8 15.4 20.2 13.8"/></g></svg>Limassol, Cyprus<br>23 or 24 May 2027</p>
   </nav>
 
@@ -241,6 +243,15 @@
 
 <script>
 (function () {
+  var root = document.documentElement, tb = document.getElementById('theme'), tl = document.getElementById('theme-label');
+  function paint() { tl.textContent = root.getAttribute('data-theme') === 'light' ? 'Dark mode' : 'Light mode'; }
+  paint();
+  tb.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+    paint();
+  });
   var btn = document.querySelector('.menu-btn');
   var list = document.getElementById('navlist');
   btn.addEventListener('click', function () {
