@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InsideOut 2027 · Knowledge-Guided Measurement of AI Systems · ESWC 2027</title>
+<meta name="description" content="InsideOut: Knowledge-Guided Measurement of AI Systems, from Mechanisms to Harnesses. 1st International Workshop at ESWC 2027, Limassol, Cyprus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <nav class="side" aria-label="Sections">
+    <a class="brand" href="#top" aria-label="InsideOut 2027, top of page">
+      <span class="mark" aria-hidden="true">[<i></i>]</span>
+      <span class="brand-text">Inside<em>Out</em><small>ESWC 2027</small></span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="navlist">Menu</button>
+    <ul id="navlist">
+      <li><a href="#announcements">Announcements</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#card">Measurement Card</a></li>
+      <li><a href="#cfp">Call for Papers</a></li>
+      <li><a href="#dates">Important Dates</a></li>
+      <li><a href="#programme">Programme</a></li>
+      <li><a href="#organizers">Organizers</a></li>
+      <li><a href="#committee">Program Committee</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <p class="side-foot">1st edition<br>Limassol, Cyprus<br>23 or 24 May 2027</p>
+  </nav>
+
+  <main id="top">
+
+    <header class="hero">
+      <p class="kicker">1st International Workshop · co-located with ESWC 2027</p>
+      <h1>Inside<em>Out</em></h1>
+      <p class="subtitle">Knowledge-Guided Measurement of AI Systems, from Mechanisms to Harnesses</p>
+      <dl class="facts">
+        <div><dt>When</dt><dd>23 or 24 May 2027</dd></div>
+        <div><dt>Where</dt><dd>Limassol, Cyprus</dd></div>
+        <div><dt>Format</dt><dd>Full day, with interactive sessions</dd></div>
+        <div><dt>Submission</dt><dd>18 March 2027</dd></div>
+      </dl>
+      <p class="actions">
+        <a class="btn primary" href="#cfp">Call for Papers</a>
+        <a class="btn" href="#card">The Measurement Card</a>
+        <a class="btn" href="#dates">Important dates</a>
+      </p>
+      <p class="status">Status: the workshop proposal is under review by the ESWC 2027 workshop chairs. Dates and details are provisional until acceptance.</p>
+    </header>
+
+    <section id="announcements">
+      <h2><span class="num">01</span>Announcements</h2>
+      <ul class="news">
+        <li>
+          <time datetime="2026-12-18">18 Dec 2026</time>
+          <p><strong>Website online.</strong> The workshop proposal has been submitted to ESWC 2027. The call for papers will follow on 14 January 2027.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2><span class="num">02</span>About</h2>
+      <p class="lead">AI systems are built faster than they are measured. A model, a pipeline, an agent or a world model may pass a benchmark and still fail for reasons no one can explain.</p>
+      <p>Two traditions address this. <strong>Mechanistic interpretability</strong> measures a system from the inside. <strong>Harness-based testing</strong> measures it from the outside. Both need a reference for what is correct. InsideOut holds that this reference is <em>knowledge</em>: knowledge graphs, ontologies and rules state a domain's concepts and relationships explicitly.</p>
+      <p>The workshop covers diagnosis, measurement, analysis and intervention. Each paper answers one question: <em>what is measured, from inside or outside, against which knowledge, and why does this suit the use case?</em> The answer is given in a one-page Measurement Card. A measurement may serve as a rubric, as a reward for another model, or as the signal for self-improvement.</p>
+
+      <div class="cols">
+        <div>
+          <h3>Why now</h3>
+          <p>AI systems are now compositions of models, pipelines, agents and world models, so a score on the final output does not show which part failed. Measurements also train systems: rubrics become rewards, and an error in measurement is learned by the next model.</p>
+        </div>
+        <div>
+          <h3>Why knowledge</h3>
+          <p>Learned representations capture patterns, not always the facts and rules of a domain. Inside a model, knowledge labels what a probe should find. Outside, it generates tests and checks outputs without sole reliance on LLM judges. SHACL makes rules executable; provenance and traces make runs replayable.</p>
+        </div>
+        <div>
+          <h3>Inside or outside</h3>
+          <p>Inside measurement explains mechanisms but scales poorly. Outside measurement scales but may be passed for the wrong reasons. Authors justify their choice, and over time the cards form a catalogue of which measurement suits which system.</p>
+        </div>
+      </div>
+
+      <h3>Who should attend</h3>
+      <p>Researchers in the Semantic Web, interpretability, evaluation, reinforcement learning, agents, neurosymbolic AI and world models, and practitioners who audit AI in health, regulation, manufacturing, education and security. We expect 25 to 40 participants.</p>
+
+      <h3>What to expect</h3>
+      <ol class="plain">
+        <li>Paired keynotes, one from the inside and one from the outside.</li>
+        <li>A gallery of Measurement Cards, with an award for the clearest card.</li>
+        <li>Live replay of a result from released code.</li>
+        <li>A public catalogue of cards, which seeds a shared task in 2028.</li>
+      </ol>
+    </section>
+
+    <section id="card">
+      <h2><span class="num">03</span>The Measurement Card</h2>
+      <p>Every paper adds one page, outside the page limit, with eight fields. It is how InsideOut keeps measurements comparable.</p>
+      <div class="card" role="group" aria-label="Measurement Card fields">
+        <div class="card-head"><span>Measurement Card</span><span>InsideOut 2027</span></div>
+        <ol>
+          <li><b>System or component</b><span>What is being measured?</span></li>
+          <li><b>Property measured</b><span>What should the measure tell us?</span></li>
+          <li><b>Inside, outside or both</b><span>And why?</span></li>
+          <li><b>Knowledge used</b><span>With source and version.</span></li>
+          <li><b>Stage</b><span>Diagnosis, measurement, analysis or intervention.</span></li>
+          <li><b>Use</b><span>Rubric, reward or self-improvement.</span></li>
+          <li><b>Limits</b><span>And ways to game the measure.</span></li>
+          <li><b>Code, data and licence</b><span>Where to find them.</span></li>
+        </ol>
+      </div>
+      <p class="note">A card template will be published with the call for papers.</p>
+    </section>
+
+    <section id="cfp">
+      <h2><span class="num">04</span>Call for Papers</h2>
+      <h3>Topics</h3>
+      <p>Topics include, but are not limited to:</p>
+      <ul class="topics">
+        <li><b>Inside.</b> Mechanistic interpretability; knowledge probes; concept attribution aligned with ontologies; circuits for facts and rules; inspection of world-model states.</li>
+        <li><b>Outside.</b> Knowledge-graph-based harnesses and tests; grounding, consistency and reasoning checks; replay of pipelines and agent teams; audit of LLM judges.</li>
+        <li><b>Choice and validity.</b> Agreement between inside and outside measures; validity and reliability; cost and scale.</li>
+        <li><b>From measurement to building.</b> Rubrics; rewards and preference data; process supervision; self-improvement; intervention and repair; reward gaming.</li>
+        <li><b>Knowledge as reference.</b> Knowledge graphs, ontologies, rules, regulations and guidelines; versioned knowledge; incomplete or wrong knowledge.</li>
+        <li><b>Applications and resources.</b> Health, compliance, manufacturing, education, security; benchmarks, datasets and tools.</li>
+      </ul>
+
+      <h3>Tracks and length</h3>
+      <p>All three tracks accept full papers of up to 8 pages and short papers of up to 4 pages, excluding references. Appendices and supplementary material are unlimited. The Measurement Card is one extra page.</p>
+      <div class="tracks">
+        <div><h4>Research</h4><p>Methods, frameworks, harnesses and resources. Code and data must be public by camera-ready.</p></div>
+        <div><h4>Position</h4><p>Arguments, open problems and negative results. Code is optional.</p></div>
+        <div><h4>Industry</h4><p>Measurement in deployed systems. Code, or a synthetic reproduction package, is expected.</p></div>
+      </div>
+
+      <h3>Submission and review</h3>
+      <p>Format: CEUR-ART. Each paper receives at least two reviews through the workshop's ESWC EasyChair track (link to follow). Accepted papers are published in CEUR-WS.</p>
+
+      <h3>Selection criteria</h3>
+      <p>Each criterion is scored from 1 to 5. Negative results are judged by the quality of the study, not by the outcome.</p>
+      <table>
+        <thead><tr><th>Criterion</th><th>Applies to</th></tr></thead>
+        <tbody>
+          <tr><td>Fit: measures an AI system against knowledge</td><td>all tracks</td></tr>
+          <tr><td>Measurement Card complete; choice of inside or outside justified</td><td>all tracks</td></tr>
+          <tr><td>Originality</td><td>all tracks</td></tr>
+          <tr><td>Soundness and validity</td><td>research, industry</td></tr>
+          <tr><td>Reproducibility</td><td>research (required), industry</td></tr>
+          <tr><td>Quality of argument</td><td>position</td></tr>
+          <tr><td>Lessons for practice</td><td>industry</td></tr>
+          <tr><td>Clarity</td><td>all tracks</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="dates">
+      <h2><span class="num">05</span>Important Dates</h2>
+      <table class="dates">
+        <tbody>
+          <tr><td>Website and call for papers</td><td>14 January 2027</td></tr>
+          <tr class="hl"><td>Paper submission</td><td>18 March 2027</td></tr>
+          <tr><td>Notification</td><td>8 April 2027</td></tr>
+          <tr><td>Camera-ready</td><td>22 April 2027</td></tr>
+          <tr><td>Workshop</td><td>23 or 24 May 2027</td></tr>
+        </tbody>
+      </table>
+      <p class="note">All deadlines are 23:59 AoE (Anywhere on Earth). Dates are provisional until the workshop is accepted.</p>
+    </section>
+
+    <section id="programme">
+      <h2><span class="num">06</span>Programme</h2>
+      <p>A full day of four sessions. Talks are 15 minutes plus 5 for questions. The number of talks will follow the accepted papers, and keynote speakers will be invited after acceptance. This is a tentative schedule.</p>
+      <table class="sched">
+        <tbody>
+          <tr><td>09:00–09:10</td><td>Opening remarks</td></tr>
+          <tr><td>09:10–10:00</td><td><b>Keynote 1:</b> measuring from the inside</td></tr>
+          <tr><td>10:00–10:30</td><td>Research papers (2 talks)</td></tr>
+          <tr class="brk"><td>10:30–11:00</td><td>Coffee break · Measurement Card gallery</td></tr>
+          <tr><td>11:00–11:50</td><td><b>Keynote 2:</b> measuring from the outside</td></tr>
+          <tr><td>11:50–12:30</td><td>Research papers (2 talks), each with a live replay</td></tr>
+          <tr class="brk"><td>12:30–14:00</td><td>Lunch</td></tr>
+          <tr><td>14:00–15:00</td><td>Industry papers (3 talks)</td></tr>
+          <tr><td>15:00–15:30</td><td>Position papers (lightning talks, 5 minutes each)</td></tr>
+          <tr class="brk"><td>15:30–16:00</td><td>Coffee break · card voting</td></tr>
+          <tr><td>16:00–16:40</td><td><b>Breakout:</b> choose inside or outside for a system brought by a participant</td></tr>
+          <tr><td>16:40–17:20</td><td><b>Panel:</b> what should be measured before we build?</td></tr>
+          <tr><td>17:20–17:30</td><td>Closing · card award · plans for 2028</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="organizers">
+      <h2><span class="num">07</span>Organizers</h2>
+      <div class="people">
+        <article>
+          <h3>Ritvik Garimella</h3>
+          <p class="aff">AI Institute, University of South Carolina</p>
+          <p>Ph.D. student working on how LLM-based agents detect, diagnose and recover from failures, including multi-agent orchestration (DYNO, Best Paper Award at the AAAI 2026 LaMAS Workshop) and structured agent evaluation (SAAG). Serves on the ICAPS Program Committee.</p>
+          <p class="links"><a href="mailto:ritvikg@sc.edu">ritvikg@sc.edu</a> · <a href="https://ritvikg.com/">ritvikg.com</a></p>
+        </article>
+        <article class="tba"><h3>To be announced</h3><p class="aff">Organizer 2</p></article>
+        <article class="tba"><h3>To be announced</h3><p class="aff">Organizer 3</p></article>
+        <article class="tba"><h3>To be announced</h3><p class="aff">Organizer 4</p></article>
+      </div>
+    </section>
+
+    <section id="committee">
+      <h2><span class="num">08</span>Program Committee</h2>
+      <p>The Program Committee spans the Semantic Web, interpretability, evaluation, NLP and agent communities. The list will be published here once confirmed.</p>
+    </section>
+
+    <section id="contact">
+      <h2><span class="num">09</span>Contact</h2>
+      <p>Questions about the workshop or the Measurement Card: <a href="mailto:ritvikg@sc.edu">ritvikg@sc.edu</a>, AI Institute, University of South Carolina.</p>
+    </section>
+
+    <footer>
+      <p>InsideOut 2027 · 1st International Workshop at ESWC 2027, Limassol, Cyprus</p>
+    </footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  var btn = document.querySelector('.menu-btn');
+  var list = document.getElementById('navlist');
+  btn.addEventListener('click', function () {
+    var open = list.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+  list.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { list.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+  });
+  var links = [].slice.call(document.querySelectorAll('#navlist a'));
+  var map = {};
+  links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting && map[en.target.id]) {
+          links.forEach(function (a) { a.classList.remove('active'); });
+          map[en.target.id].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    Object.keys(map).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
